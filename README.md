@@ -21,11 +21,11 @@ If three language models answer a question and vote, is it better to use three d
 
 The experiments are done and I'm writing the paper now. It's a faculty-supervised project, and the code stays private until the paper is ready.
 
-## 🎟️ CampusHub
+## 🎟️ [CampusHub](https://github.com/aarif-ai/CampusHub)
 
 <img src="assets/campushub-flow.svg" width="100%" alt="An event goes from Draft to Submitted, Approved, Published and Completed.">
 
-A web app that runs a campus event from the first proposal to the certificate. Students check in with a signed QR code, and anyone can check online that a certificate is real. It has 351 automated tests. I built it solo with AI assistance, and the code is private for now.
+A web app that runs a campus event from the first proposal to the certificate. Students check in with a signed QR code, and anyone can check online that a certificate is real. It has 351 automated tests. I built it solo with AI assistance.
 
 `Python` `Flask` `SQLAlchemy` `PostgreSQL` `pytest` `GitHub Actions`
 
