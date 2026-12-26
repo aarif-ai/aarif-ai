@@ -9,8 +9,8 @@ B.Tech student in AI and Data Science at the University of Kashmir, North Campus
 **LLM agent teams (research, Oct 2026 – present)**
 If three language models answer a question and vote, is it better to use three different models or the same one three times? I tested all 56 three-agent teams you can make from six open-weight models, on four reasoning benchmarks and one NVIDIA A30 GPU. The experiments are done and I'm writing the paper now. It's a faculty-supervised project, and the code stays private until the paper is ready.
 
-**SnapRoll (starting this winter)**
-An app that marks class attendance from a group photo. I'm building it with a classmate.
+**RollSnap (started this winter)**
+An Android app that takes class attendance from two photos of the class, and the teacher confirms the result. I'm building it with a classmate. We're in the planning stage.
 
 ## Projects
 
