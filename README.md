@@ -64,10 +64,6 @@ A web app that runs a campus event from the first proposal to the certificate. S
 
 ![Python](https://img.shields.io/badge/Python-111823?style=for-the-badge&logo=python&logoColor=5eead4)
 ![C](https://img.shields.io/badge/C-111823?style=for-the-badge&logo=c&logoColor=5eead4)
-![C++](https://img.shields.io/badge/C%2B%2B-111823?style=for-the-badge&logo=cplusplus&logoColor=5eead4)
-![JavaScript](https://img.shields.io/badge/JavaScript-111823?style=for-the-badge&logo=javascript&logoColor=5eead4)
-![HTML](https://img.shields.io/badge/HTML-111823?style=for-the-badge&logo=html5&logoColor=5eead4)
-![CSS](https://img.shields.io/badge/CSS-111823?style=for-the-badge&logo=css&logoColor=5eead4)
 ![SQL](https://img.shields.io/badge/SQL-111823?style=for-the-badge)
 ![MySQL](https://img.shields.io/badge/MySQL-111823?style=for-the-badge&logo=mysql&logoColor=5eead4)
 ![SQLite](https://img.shields.io/badge/SQLite-111823?style=for-the-badge&logo=sqlite&logoColor=5eead4)
@@ -76,8 +72,12 @@ A web app that runs a campus event from the first proposal to the certificate. S
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-111823?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-111823?style=for-the-badge&logo=git&logoColor=5eead4)
 
-**Used in projects, still learning**
+**Familiar with**
 
+![HTML](https://img.shields.io/badge/HTML-111823?style=for-the-badge&logo=html5&logoColor=818cf8)
+![CSS](https://img.shields.io/badge/CSS-111823?style=for-the-badge&logo=css&logoColor=818cf8)
+![JavaScript](https://img.shields.io/badge/JavaScript-111823?style=for-the-badge&logo=javascript&logoColor=818cf8)
+![C++](https://img.shields.io/badge/C%2B%2B-111823?style=for-the-badge&logo=cplusplus&logoColor=818cf8)
 ![Flask](https://img.shields.io/badge/Flask-111823?style=for-the-badge&logo=flask&logoColor=818cf8)
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-111823?style=for-the-badge&logo=sqlalchemy&logoColor=818cf8)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111823?style=for-the-badge&logo=postgresql&logoColor=818cf8)
