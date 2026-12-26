@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" role="img" aria-labelledby="t d">
+<title id="t">Aarif Mushtaq</title>
+<desc id="d">AI and Data Science student, University of Kashmir. The pattern shows all 56 teams of three that can be made from six language models, with one colour per model.</desc>
+<style>text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}path{fill:none;stroke-width:13;stroke-linecap:round;animation:p 12s ease-in-out infinite}@keyframes p{0%,14%{opacity:1}20%,94%{opacity:.5}100%{opacity:1}}@media(prefers-reduced-motion:reduce){path{animation:none}}</style>
+<rect x="1" y="1" width="998" height="378" rx="18" fill="#0a0e14" stroke="#1e2a3a" stroke-width="2"/>
+<text x="56" y="142" font-size="66" fill="#e6edf3" font-weight="700" letter-spacing="-1.5">Aarif Mushtaq</text>
+<text x="58" y="190" font-size="25" fill="#5eead4">AI and Data Science, University of Kashmir</text>
+<text x="58" y="262" font-size="23" fill="#9aa7b6">I study how language models</text>
+<text x="58" y="294" font-size="23" fill="#9aa7b6">work in teams, and I build</text>
+<text x="58" y="326" font-size="23" fill="#9aa7b6">web apps in Python.</text>
+<path stroke="#5eead4" style="animation-delay:-12s" d="M628 49h0M620 63h0M636 63h0M880 49h0M872 63h0M922 49h0M914 63h0M628 88h0M620 102h0M670 88h0M662 102h0M712 88h0M704 102h0M754 88h0M796 88h0M838 88h0M880 88h0M922 88h0M796 205h0M838 205h0M880 205h0M922 205h0M628 244h0M670 244h0M712 244h0M754 244h0M796 244h0M838 244h0"/>
+<path stroke="#818cf8" style="animation-delay:-10s" d="M670 49h0M662 63h0M678 63h0M888 63h0M746 102h0M762 102h0M628 127h0M620 141h0M670 127h0M662 141h0M712 127h0M704 141h0M754 127h0M746 141h0M796 127h0M838 127h0M880 127h0M922 127h0M788 219h0M830 219h0M872 219h0M914 219h0M880 244h0M922 244h0M628 283h0M670 283h0M712 283h0M754 283h0"/>
+<path stroke="#fbbf24" style="animation-delay:-8s" d="M712 49h0M704 63h0M720 63h0M930 63h0M788 102h0M804 102h0M636 141h0M788 141h0M804 141h0M628 166h0M620 180h0M670 166h0M662 180h0M712 166h0M704 180h0M754 166h0M796 166h0M838 166h0M804 219h0M620 258h0M662 258h0M704 258h0M872 258h0M914 258h0M620 297h0M796 283h0M838 283h0M880 283h0"/>
+<path stroke="#fb7185" style="animation-delay:-6s" d="M754 49h0M746 63h0M762 63h0M636 102h0M830 102h0M846 102h0M678 141h0M830 141h0M846 141h0M636 180h0M746 180h0M762 180h0M880 166h0M872 180h0M922 166h0M914 180h0M628 205h0M670 205h0M846 219h0M636 258h0M746 258h0M788 258h0M888 258h0M662 297h0M704 297h0M788 297h0M830 297h0M922 283h0"/>
+<path stroke="#38bdf8" style="animation-delay:-4s" d="M796 49h0M788 63h0M804 63h0M678 102h0M872 102h0M888 102h0M720 141h0M872 141h0M888 141h0M678 180h0M788 180h0M804 180h0M888 180h0M620 219h0M636 219h0M712 205h0M704 219h0M754 205h0M888 219h0M678 258h0M762 258h0M830 258h0M930 258h0M678 297h0M746 297h0M804 297h0M872 297h0M914 297h0"/>
+<path stroke="#a3e635" style="animation-delay:-2s" d="M838 49h0M830 63h0M846 63h0M720 102h0M914 102h0M930 102h0M762 141h0M914 141h0M930 141h0M720 180h0M830 180h0M846 180h0M930 180h0M662 219h0M678 219h0M720 219h0M746 219h0M762 219h0M930 219h0M720 258h0M804 258h0M846 258h0M636 297h0M720 297h0M762 297h0M846 297h0M888 297h0M930 297h0"/>
+<text x="775" y="345" font-size="18" fill="#9aa7b6" text-anchor="middle">56 teams of three, from six models</text>
+</svg>
